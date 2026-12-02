@@ -1,0 +1,21 @@
+ACADEMY SYSTEM — Versão 2.0
+
+1. Extraia o ZIP para uma pasta no computador.
+2. Abra a pasta academy_system.
+3. Faça duplo clique em index.html.
+4. O sistema abre no navegador (Chrome, Edge ou Firefox).
+
+1. Instale as dependências: npm install
+2. Inicie o servidor local: npm run dev
+3. Abra o endereço indicado pelo terminal.
+
+Inclui os módulos Dashboard, Missões, Academia, Calendário, Focus Mode,
+Evolução, Conquistas e Perfil.
+
+A persistência usa IndexedDB. Na primeira abertura da versão 2.0, os dados
+academy_v1 e academy_v2 no localStorage são migrados automaticamente. Os
+dados antigos permanecem como cópia até serem removidos manualmente.
+O perfil permite exportar os dados locais em JSON.
+
+Documentação da Fase 4:
+- ESPECIFICACAO_FASE4.md
